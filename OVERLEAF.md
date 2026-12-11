@@ -109,6 +109,6 @@ For a project linked to Overleaf. Off until you turn it on.
    are on **and** the project may push (sync panel ▸ **Allow pushing**; new links start read-only), and
    you are signed in. Otherwise it is greyed out; click it to see what is missing and go fix it.
    Pushing in **Reviewing** needs that overleaf.com sign-in too (Overleaf has to turn track changes on
-   first); if it has lapsed, the push stops and offers **Sign in to Overleaf…**, then press Push again.
+   first); if it has lapsed, the push stops and offers **Sign in to Overleaf…**; sign in, then press **Review again**.
 8. **Offline.** Actions you take offline wait ("Queued — sent when Overleaf answers") and go out when
    Overleaf answers again.
