@@ -1,12 +1,12 @@
 # InfiniteLeaf alpha
 
-## Download the latest alpha (0.2.0-alpha.13)
+## Download the latest alpha (0.2.0-alpha.14)
 
-- **[Apple Silicon Macs (M1 or later)](https://github.com/rodelcr/infiniteleaf-alpha/releases/download/v0.2.0-alpha.13/InfiniteLeaf-0.2.0-alpha.13-aarch64.dmg)**
-- [Intel Macs](https://github.com/rodelcr/infiniteleaf-alpha/releases/download/v0.2.0-alpha.13/InfiniteLeaf-0.2.0-alpha.13-x86_64.dmg)
+- **[Apple Silicon Macs (M1 or later)](https://github.com/rodelcr/infiniteleaf-alpha/releases/download/v0.2.0-alpha.14/InfiniteLeaf-0.2.0-alpha.14-aarch64.dmg)**
+- [Intel Macs](https://github.com/rodelcr/infiniteleaf-alpha/releases/download/v0.2.0-alpha.14/InfiniteLeaf-0.2.0-alpha.14-x86_64.dmg)
 
 Which Mac do I have? Apple menu ▸ About This Mac: "Chip: Apple M…" is Apple Silicon.
-Install steps and what to try: [tester notes](ALPHA_NOTES-0.2.0-alpha.13.md).
+Install steps and what to try: [tester notes](ALPHA_NOTES-0.2.0-alpha.14.md).
 All releases: [Releases](https://github.com/rodelcr/infiniteleaf-alpha/releases).
 Connect to Overleaf: [Overleaf guide](OVERLEAF.md). Connect to Zotero: [Zotero guide](ZOTERO.md).
 
@@ -65,7 +65,7 @@ is easiest. `git` is needed for version control; if macOS offers to install the 
   LaTeX commands appear below it, ready to insert. The recognition comes from
   [Detexify](https://detexify.kirelabs.org) by Daniel Kirsch.
 
-More to try, and what you should see: [tester notes](ALPHA_NOTES-0.2.0-alpha.13.md).
+More to try, and what you should see: [tester notes](ALPHA_NOTES-0.2.0-alpha.14.md).
 
 ## Key features
 InfiniteLeaf is a local, Overleaf-like LaTeX editor: your files stay in a folder on
